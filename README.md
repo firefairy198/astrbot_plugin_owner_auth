@@ -1,0 +1,2 @@
+# astrbot_plugin_owner_auth
+maimai移植astr用户识别
